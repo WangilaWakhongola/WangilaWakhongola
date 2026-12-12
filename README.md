@@ -1,9 +1,10 @@
+![Uploading coding-hello-world.svg…]()
 <h1 align="center">Wangila Wakhongola</h1>
 
 <h3 align="center">Tech Enthusiast · Python Developer · Lifelong Learner</h3>
 
 <p align="center"><em>Where curiosity meets code, and learning turns into building.</em></p>
-<p align="center">
+
  
 # 💫 About Me:
 Passionate about learning new technologies and building useful projects. Continuously developing my knowledge in computer science and programming.<br>I love Computer & Science 
