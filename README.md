@@ -4,9 +4,9 @@
 
 <p align="center"><em>Where curiosity meets code, and learning turns into building.</em></p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WangilaWakhongola/WangilaWakhongola/main/assets/coding-hello-world.svg" alt="Hello World introduction" />
+  <img src="coding-hello-world.svg" alt="Hello World introduction" />
 </p>
-# 💫 About Me:
+💫 About Me:
 Passionate about learning new technologies and building useful projects. Continuously developing my knowledge in computer science and programming.<br>I love Computer & Science 
 
 
