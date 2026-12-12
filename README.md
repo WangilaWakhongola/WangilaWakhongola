@@ -1,4 +1,4 @@
-![Uploading coding-hello-world.svg…]()
+
 <h1 align="center">Wangila Wakhongola</h1>
 
 <h3 align="center">Tech Enthusiast · Python Developer · Lifelong Learner</h3>
