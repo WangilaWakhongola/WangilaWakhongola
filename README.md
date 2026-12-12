@@ -4,6 +4,7 @@
 <h3 align="center">Tech Enthusiast · Python Developer · Lifelong Learner</h3>
 
 <p align="center"><em>Where curiosity meets code, and learning turns into building.</em></p>
+![Hello World](coding-hello-world.svg)
 
  
 # 💫 About Me:
