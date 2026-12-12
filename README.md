@@ -105,7 +105,7 @@ Passionate about learning new technologies and building useful projects. Continu
   </tr>
 </table>
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Tksagake&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
+  <img src="https://github-contributor-stats.vercel.app/api?username=Tksagake&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
 </p>
 
 
