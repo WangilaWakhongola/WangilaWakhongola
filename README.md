@@ -39,7 +39,7 @@ Passionate about learning new technologies and building useful projects. Continu
 
 ## 🏆 GitHub Stats:
 <p align="center">
-  <img src="github-stats.svg" alt="GitHub stats" width="800">
+  <img src="https://raw.githubusercontent.com/WangilaWakhongola/WangilaWakhongola/main/github-stats.svg" alt="GitHub stats" width="800">
 </p>
 
 ### ✍️ Random Dev Quote
