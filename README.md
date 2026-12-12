@@ -38,9 +38,25 @@ Passionate about learning new technologies and building useful projects. Continu
 </div>
 
 ## 🏆 GitHub Stats:
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="5">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=wangilawakhongola&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://streak-stats.demolab.com/?user=wangilawakhongola&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WangilaWakhongola/WangilaWakhongola/main/github-stats.svg" alt="GitHub stats" width="800">
+  <img src="https://github-contributor-stats.vercel.app/api?username=WangilaWakhongola&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
 </p>
+
+
+</div>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
