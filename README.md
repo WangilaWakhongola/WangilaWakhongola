@@ -6,7 +6,7 @@
 <p align="center">
   <img src="coding-hello-world.svg" alt="Hello World introduction" />
 </p>
-💫 About Me:
+#💫 About Me:
 Passionate about learning new technologies and building useful projects. Continuously developing my knowledge in computer science and programming.<br>I love Computer & Science 
 
 
