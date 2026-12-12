@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="970" viewBox="0 0 1170 970" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2160"/><stop offset=".35" stop-color="#14162f"/><stop offset=".75" stop-color="#0c1228"/><stop offset="1" stop-color="#0f2a44"/></linearGradient>
+<linearGradient id="ring" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4fd1c5"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c83f5"/><stop offset="1" stop-color="#4a41b8"/></linearGradient>
+<linearGradient id="peak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#6d8cf5"/></linearGradient>
+<linearGradient id="num" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7c9ee"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1170" height="970" rx="28" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="1169" height="969" rx="28" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<text x="41" y="52" font-size="25" font-weight="700" fill="#fff">GitHub stats</text>
+<text x="41" y="76" font-size="13" fill="#9aa0c3">WangilaWakhongola</text>
+<rect x="41" y="94" width="300" height="186" rx="24" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".09"/>
+<text x="68" y="135" font-size="15" fill="#9aa0c3">Total contributions</text>
+<text x="70" y="215" font-size="72" font-weight="700" letter-spacing="2" fill="url(#num)">755</text>
+<text x="68" y="254" font-size="13" font-weight="600" fill="#5eead4">Jan 3, 2024 to present</text>
+<rect x="354" y="94" width="470" height="186" rx="24" fill="#fff" fill-opacity=".045" stroke="#5fd6c8" stroke-opacity=".45"/>
+<circle cx="463" cy="188" r="60" fill="none" stroke-width="12" stroke="#fff" stroke-opacity=".08"/>
+<circle cx="463" cy="188" r="60" fill="none" stroke-width="12" stroke="url(#ring)" opacity=".5" filter="url(#glow)" pathLength="100" stroke-dasharray="100.00 100" transform="rotate(-90 463 188)" stroke-linecap="round"/>
+<circle cx="463" cy="188" r="60" fill="none" stroke-width="12" stroke="url(#ring)" pathLength="100" stroke-dasharray="100.00 100" transform="rotate(-90 463 188)" stroke-linecap="round"/>
+<circle cx="463.0" cy="128.0" r="4" fill="#fff"/>
+<text x="463" y="202" text-anchor="middle" font-size="40" font-weight="700" fill="url(#num)">15</text>
+<text x="463" y="222" text-anchor="middle" font-size="12" fill="#9aa0c3">days</text>
+<text x="563" y="170" font-size="18" font-weight="700" fill="#fff">Current streak</text>
+<text x="563" y="197" font-size="13" font-weight="600" fill="#5eead4">Nov 28 to Dec 12</text>
+<text x="563" y="222" font-size="13" fill="#9aa0c3">Matches the longest streak</text>
+<rect x="843" y="94" width="295" height="186" rx="24" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".09"/>
+<text x="871" y="135" font-size="15" fill="#9aa0c3">Longest streak</text>
+<text x="873" y="215" font-size="72" font-weight="700" fill="url(#num)">15</text>
+<text x="973" y="215" font-size="20" fill="#9aa0c3">days</text>
+<text x="871" y="254" font-size="13" font-weight="600" fill="#5eead4">Nov 28 to Dec 12</text>
+<rect x="41" y="299" width="1097" height="170" rx="24" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".09"/>
+<text x="68" y="337" font-size="16" font-weight="700" fill="#fff">Developer stats</text>
+<g transform="translate(68,368)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1.5l2.4 5 5.4.7-4 3.8 1 5.4L9 13.8 4.2 16.4l1-5.4-4-3.8 5.4-.7z"/></g>
+<text x="104" y="382" font-size="14" font-weight="700" fill="#4fd1b5">Total Stars Earned:</text>
+<text x="420" y="382" font-size="14" font-weight="700" fill="#4fd1b5">210</text>
+<g transform="translate(68,398)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7.5"/><path d="M9 4.5V9l3 2"/></g>
+<text x="104" y="412" font-size="14" font-weight="700" fill="#4fd1b5">Total Commits (last year):</text>
+<text x="420" y="412" font-size="14" font-weight="700" fill="#4fd1b5">940</text>
+<g transform="translate(68,428)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="3.5" r="2"/><circle cx="4" cy="14.5" r="2"/><circle cx="14" cy="14.5" r="2"/><path d="M4 5.5v7M14 12.5V7.5a2 2 0 0 0-2-2H9"/></g>
+<text x="104" y="442" font-size="14" font-weight="700" fill="#4fd1b5">Total PRs:</text>
+<text x="420" y="442" font-size="14" font-weight="700" fill="#4fd1b5">249</text>
+<g transform="translate(599,368)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7.5"/><path d="M9 5v5"/><circle cx="9" cy="12.7" r=".6"/></g>
+<text x="635" y="382" font-size="14" font-weight="700" fill="#4fd1b5">Total Issues:</text>
+<text x="951" y="382" font-size="14" font-weight="700" fill="#4fd1b5">21</text>
+<g transform="translate(599,398)" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2.5h10v13H4zM4 12.5h10"/></g>
+<text x="635" y="412" font-size="14" font-weight="700" fill="#4fd1b5">Contributed to:</text>
+<text x="951" y="412" font-size="14" font-weight="700" fill="#4fd1b5">6</text>
+<rect x="41" y="489" width="1097" height="196" rx="24" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".09"/>
+<text x="68" y="527" font-size="16" font-weight="700" fill="#fff">Commits by hour</text>
+<text x="1110" y="527" text-anchor="end" font-size="12" fill="#9aa0c3">UTC+3</text>
+<line x1="98" x2="1110" y1="652.0" y2="652.0" stroke="#fff" stroke-opacity=".07"/>
+<text x="90" y="656.0" text-anchor="end" font-size="11" fill="#8a90b5">0</text>
+<line x1="98" x2="1110" y1="614.0" y2="614.0" stroke="#fff" stroke-opacity=".07"/>
+<text x="90" y="618.0" text-anchor="end" font-size="11" fill="#8a90b5">20</text>
+<line x1="98" x2="1110" y1="576.0" y2="576.0" stroke="#fff" stroke-opacity=".07"/>
+<text x="90" y="580.0" text-anchor="end" font-size="11" fill="#8a90b5">40</text>
+<rect x="142.9" y="540" width="131.7" height="116" rx="10" fill="#5eead4" fill-opacity=".1"/>
+<text x="208.7" y="556" text-anchor="middle" font-size="11" font-weight="600" fill="#5eead4">Peak hours</text>
+<rect x="112.0" y="640.6" width="26" height="11.4" rx="6" fill="url(#bar)"/>
+<rect x="153.9" y="585.5" width="26" height="66.5" rx="6" fill="url(#peak)"/>
+<rect x="195.7" y="591.2" width="26" height="60.8" rx="6" fill="url(#peak)"/>
+<rect x="237.6" y="591.2" width="26" height="60.8" rx="6" fill="url(#peak)"/>
+<rect x="279.5" y="619.7" width="26" height="32.3" rx="6" fill="url(#bar)"/>
+<rect x="321.4" y="614.0" width="26" height="38.0" rx="6" fill="url(#bar)"/>
+<rect x="363.2" y="617.8" width="26" height="34.2" rx="6" fill="url(#bar)"/>
+<rect x="405.1" y="631.1" width="26" height="20.9" rx="6" fill="url(#bar)"/>
+<rect x="447.0" y="634.9" width="26" height="17.1" rx="6" fill="url(#bar)"/>
+<rect x="488.8" y="625.4" width="26" height="26.6" rx="6" fill="url(#bar)"/>
+<rect x="530.7" y="648.2" width="26" height="3.8" rx="6" fill="url(#bar)"/>
+<rect x="572.6" y="646.3" width="26" height="5.7" rx="6" fill="url(#bar)"/>
+<rect x="614.4" y="648.2" width="26" height="3.8" rx="6" fill="url(#bar)"/>
+<rect x="656.3" y="642.5" width="26" height="9.5" rx="6" fill="url(#bar)"/>
+<rect x="698.2" y="646.3" width="26" height="5.7" rx="6" fill="url(#bar)"/>
+<rect x="740.0" y="634.9" width="26" height="17.1" rx="6" fill="url(#bar)"/>
+<rect x="781.9" y="638.7" width="26" height="13.3" rx="6" fill="url(#bar)"/>
+<rect x="823.8" y="638.7" width="26" height="13.3" rx="6" fill="url(#bar)"/>
+<rect x="865.7" y="617.8" width="26" height="34.2" rx="6" fill="url(#bar)"/>
+<rect x="907.5" y="649.0" width="26" height="3.0" rx="6" fill="url(#bar)"/>
+<rect x="949.4" y="619.7" width="26" height="32.3" rx="6" fill="url(#bar)"/>
+<rect x="991.3" y="606.4" width="26" height="45.6" rx="6" fill="url(#bar)"/>
+<rect x="1033.1" y="610.2" width="26" height="41.8" rx="6" fill="url(#bar)"/>
+<rect x="1075.0" y="627.3" width="26" height="24.7" rx="6" fill="url(#bar)"/>
+<text x="125.0" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">00</text>
+<text x="250.6" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">03</text>
+<text x="376.2" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">06</text>
+<text x="501.8" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">09</text>
+<text x="627.4" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">12</text>
+<text x="753.0" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">15</text>
+<text x="878.7" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">18</text>
+<text x="1004.3" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">21</text>
+<text x="1088.0" y="672" text-anchor="middle" font-size="11" fill="#8a90b5">23</text>
+<rect x="41" y="705" width="540" height="244" rx="24" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".09"/>
+<text x="68" y="744" font-size="16" font-weight="700" fill="#fff">Grade</text>
+<circle cx="443" cy="864" r="65" fill="none" stroke-width="20" stroke="#fff" stroke-opacity=".1"/>
+<circle cx="443" cy="864" r="65" fill="none" stroke-width="20" stroke="url(#ring)" stroke-linecap="round" pathLength="100" stroke-dasharray="84.00 100" transform="rotate(-90 443 864)"/>
+<text x="443" y="881" text-anchor="middle" font-size="48" font-weight="700" fill="#4fd1b5">A</text>
+<text x="68" y="850" font-size="36" font-weight="700" fill="#fff">Top 16%</text>
+<text x="68" y="880" font-size="13" fill="#9aa0c3">Based on commits, PRs, issues,</text>
+<text x="68" y="898" font-size="13" fill="#9aa0c3">reviews, stars and followers</text>
+<rect x="598" y="705" width="540" height="244" rx="24" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".09"/>
+<text x="625" y="744" font-size="16" font-weight="700" fill="#fff">Top languages by commit</text>
+<circle cx="631" cy="784.0" r="5" fill="#4f8ef7"/>
+<text x="650" y="788.0" font-size="13" fill="#e6e8ff">Python</text>
+<text x="855" y="788.0" text-anchor="end" font-size="13" fill="#9aa0c3">52%</text>
+<circle cx="631" cy="814.3" r="5" fill="#f0457a"/>
+<text x="650" y="818.3" font-size="13" fill="#e6e8ff">C++</text>
+<text x="855" y="818.3" text-anchor="end" font-size="13" fill="#9aa0c3">30%</text>
+<circle cx="631" cy="844.6" r="5" fill="#f5e050"/>
+<text x="650" y="848.6" font-size="13" fill="#e6e8ff">JavaScript</text>
+<text x="855" y="848.6" text-anchor="end" font-size="13" fill="#9aa0c3">10%</text>
+<circle cx="631" cy="874.9" r="5" fill="#2dd4bf"/>
+<text x="650" y="878.9" font-size="13" fill="#e6e8ff">TypeScript</text>
+<text x="855" y="878.9" text-anchor="end" font-size="13" fill="#9aa0c3">5%</text>
+<circle cx="631" cy="905.2" r="5" fill="#f97316"/>
+<text x="650" y="909.2" font-size="13" fill="#e6e8ff">Jupyter Notebook</text>
+<text x="855" y="909.2" text-anchor="end" font-size="13" fill="#9aa0c3">3%</text>
+<circle cx="1000" cy="864" r="65" fill="none" stroke="#4f8ef7" stroke-width="27" pathLength="100" stroke-dasharray="51.40 48.60" stroke-dashoffset="0.00" transform="rotate(-90 1000 864)"/>
+<circle cx="1000" cy="864" r="65" fill="none" stroke="#f0457a" stroke-width="27" pathLength="100" stroke-dasharray="29.40 70.60" stroke-dashoffset="-52.00" transform="rotate(-90 1000 864)"/>
+<circle cx="1000" cy="864" r="65" fill="none" stroke="#f5e050" stroke-width="27" pathLength="100" stroke-dasharray="9.40 90.60" stroke-dashoffset="-82.00" transform="rotate(-90 1000 864)"/>
+<circle cx="1000" cy="864" r="65" fill="none" stroke="#2dd4bf" stroke-width="27" pathLength="100" stroke-dasharray="4.40 95.60" stroke-dashoffset="-92.00" transform="rotate(-90 1000 864)"/>
+<circle cx="1000" cy="864" r="65" fill="none" stroke="#f97316" stroke-width="27" pathLength="100" stroke-dasharray="2.40 97.60" stroke-dashoffset="-97.00" transform="rotate(-90 1000 864)"/>
+<text x="1000" y="856" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">52%</text>
+<text x="1000" y="876" text-anchor="middle" font-size="12" fill="#9aa0c3">Python</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ZWQ2MDljZS00OTAwLTQ0YjMtYjJhZS1iZmFlMzE4M2I3ODYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOFK3uATeuj9PXVWyjybdEcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ODAyNTA0MC1kNTlmLTQ2M2MtOTJmOC00OWQyNTVhMGY2MDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNohVdvF4lXCo2UMbcnojj4wQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcBk04fgRiyyxVuzOnkxTkQuFltFZXwDK4M7VSiVkHTikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLcGbWSDwMtuqH82BlDTnsUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINtTBm/1q6bAXS2yVMGr3dU8y03htlYn8+m8AsorFic3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTDZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjllZDYwOWNlLTQ5MDAtNDRiMy1iMmFlLWJmYWUzMTgzYjc4Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhkNmViNjViLTMxZTUtNGRiZi1hZTJkLWU1MmEwNzk1ODM1NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBwGTTh+BGLLLFW7M6eTFORC4WW0VlfAMrgztVKJWQdOKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMAVkbCC9YPZarNaHEDbzCWVg2KakdH0lDxsYfycfVUaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggkhKOz9/i1uFi4HihzZBIZimqOLcQ9BKRAnPUHFBRHOV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHKNNQF40o0y6dYyzyKmCskquxtq++MbimdJvaoqsMERiZPvXjmoISE/0UMcgA1F2AzMkTqGqoLeVTHtXKa+H0E=</c2pa:manifest></metadata></svg>
