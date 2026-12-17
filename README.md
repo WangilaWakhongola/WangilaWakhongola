@@ -44,7 +44,7 @@ Passionate about learning new technologies and building useful projects. Continu
 <table border="0" cellspacing="0" cellpadding="5">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=wangilawakhongola&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Tksagake&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
     </td>
     <td align="center" width="50%">
       <img src="https://streak-stats.demolab.com/?user=wangilawakhongola&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
